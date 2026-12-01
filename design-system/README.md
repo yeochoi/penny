@@ -20,6 +20,7 @@ Spend a little less each month. Penny records what you spend in a few taps, sets
 
 ## Fair compare
 
+- A Penny month runs from the start day in Settings to the day before it, the 24th to the 23rd by default, like a pay cycle. It is named after the calendar month that holds most of its days, so 24 Nov to 23 Dec is December. Month shows the dates, like 24 Nov to 23 Dec.
 - Month compares with the same days of last month. On the 18th it compares 1 to 18 November with 1 to 18 October, and reads €96 less than this time in October.
 - A month still running is marked So far in charts and never counted as a full month.
 

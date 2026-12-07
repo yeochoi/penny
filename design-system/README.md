@@ -6,7 +6,7 @@ Spend a little less each month. Penny records what you spend in a few taps, sets
 
 1. **Less and less.** Every screen answers one question. Am I spending less than before? The change line, the target and the streak all serve that.
 2. **Three taps or less.** Amount, category, save. No names, no shops, no forms. A note is optional.
-3. **Quiet and minimal.** One warm background on every screen, light type, white cards, no hero, no shadows except the tab bar. The same direction as SaySay and Manna.
+3. **Quiet and minimal.** One warm background on every screen, a small grey line and a big light number or title at the top, lists on thin lines, no hero and no shadows. The same direction as SaySay, Manna, Leave and Hum.
 4. **Gold for one thing.** `primary` fills only the main action on a screen and this month's bar. Gold text is always `gold-text`.
 5. **Less is gold, more is coral.** Saving shows in `gold-text`, spending more in `coral-text`, always with the words less or more.
 
@@ -35,10 +35,10 @@ Spend a little less each month. Penny records what you spend in a few taps, sets
 
 | Role | Tokens | Use |
 | --- | --- | --- |
-| Ground | `bg`, `surface` | Every screen, cards, pills, the tab bar |
+| Ground | `bg`, `surface`, `line`, `chip` | Every screen, Settings cards, dividers, pills and round buttons |
 | Text | `ink`, `muted`, `quiet` | Amounts and names, labels, unused arrows |
-| Action | `primary`, `soft` | The one main button, this month's bar, selected tab and pill |
-| Progress | `gold-line`, `track` | Target bar, category bars, chart bars |
+| Action | `primary`, `soft` | The one main button, this month's bar, the selected pill |
+| Progress | `gold-line`, `line` | Target bar, category bars, chart bars |
 | Saving | `gold-text` | Less than before, streaks, links |
 | More | `coral-text`, `coral-soft` | More than before, over target, delete |
 
@@ -57,41 +57,43 @@ Rules
 
 ## Typography
 
-One typeface, Outfit, from Google Fonts. Weights 300, 400 and 500 only.
+One typeface, Outfit, from Google Fonts. Weights 300, 400, 500 and 600.
 
 | Style | Size | Weight | For |
 | --- | --- | --- | --- |
 | `amount-entry` | 72 | Light | The amount in Add |
-| `amount` | 60 | Light | Spent this month |
+| `amount` | 56 | Light | Spent this month |
 | `figure` | 56 | Light | The saving on Compare |
-| `title` | 28 | Light | Screen titles |
-| `button` | 17 | Medium | Buttons and section labels |
-| `label` | 17 | Regular | The word above a big number |
-| `body` | 16 | Regular | Names and amounts in cards |
+| `title` | 40 | Light | Screen titles on Settings |
+| `section` | 20 | Semibold | Section headings like Where it went |
+| `button` | 17 | Medium | Buttons |
+| `label` | 17 | Regular | The line under a big number on Compare |
+| `body` | 17 | Regular | Names and amounts in lists |
 | `small` | 15 | Regular | Change line, dates, Today |
-| `caption` | 13 | Regular | Target line, pills, chart labels |
+| `caption` | 13 | Regular | The top line of a screen, target line, chart labels |
 
 Rules
-- Big numbers are light, never bold. Weight 500 only marks a change, a streak, a button or the selected tab.
+- Big numbers are light, never bold. Weight 500 marks a change, a streak or a button. 600 is only for section headings and the selected tab.
 - All amounts use tabular numbers.
 
 ## Layout
 
-- 28 side margin and 64 from the top on every screen.
-- The big number leads each screen. Cards follow, 24 apart.
-- Cards are white with `radius-card` and no border. Rows have no dividers.
-- The main button sits full width 16 above the tab bar.
+- 22 side margin on every screen.
+- Each screen starts with a small `muted` line, then the big number or title.
+- Lists sit straight on `bg` under a section heading, rows split by 1px `line` hairlines.
+- Only Settings uses cards, white with a 1px `line` border and `radius-card`.
+- The main button sits full width 12 above the tab bar.
 
 ## Navigation
 
-- Three tabs, Month, Compare and Settings, in a full width white bar at the bottom with `shadow-nav`. The selected tab gets `soft` and `gold-text`.
+- Three tabs, Month, Compare and Settings, in a flat full width bar on `bg` along the bottom. The selected tab is `gold-text` and semibold, with no fill.
 - Add spending on Month opens Add.
 
 ## Screens
 
-- **Month.** The month with arrows, Spent, the total, the change line, the target bar, then the top four categories with thin bars and a more link.
-- **Add.** Close and Today at the top, the amount, Add a note, eight category pills in a 4 by 2 grid, the number pad, Save. The selected pill gets `soft` with a 1.5 `gold-line` ring.
-- **Compare.** The title, the saving against June as the big number, the streak, bars for the last six months with this month in `primary` marked So far, then Since October with the four biggest changes.
+- **Month.** The dates with arrows, the total, the change line, the target bar, then Where it went with the top four categories, thin bars and a more link.
+- **Add.** Close and Today at the top, the amount, Add a note, category pills on `chip` in a 4 column grid, the number pad, Save. The selected pill gets `soft` with a 1.5 `gold-line` ring.
+- **Compare.** Last six months on top, the saving against the first month as the big number, the streak, bars for the six months straight on the background with this month in `primary` marked So far, then Since November with the four biggest changes.
 
 ## Iconography
 
